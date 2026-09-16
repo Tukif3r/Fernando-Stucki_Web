@@ -11,7 +11,7 @@ const jobs: Job[] = [
   { title: 'Mantenimiento de Caballerizas', company: 'Sinergy Cloning S.A.', period: '2024', description: 'Cuidado, higiene y alimentación de equinos de polo. Traslado de animales y mantenimiento de instalaciones.' },
   { title: 'Servicios de Jardinería y Paisajismo', company: 'Independiente', period: '2022–2023', description: 'Diseño, mantenimiento y reparación de áreas verdes y piscinas. Atención a clientes en zona residencial.' },
   { title: 'Encargado General – Producción Agrícola', company: 'Establecimiento Rural', period: '2016–2021', description: 'Supervisión de 600 hectáreas, coordinación de equipo, gestión administrativa e implementación de ensayos experimentales en soja y sorgo.' },
-  { title: 'Empleado de Campo', company: 'Producción Agrícola', period: '2014–2015', description: 'Labores generales agrícolas y mantenimiento rural. Apoyo en siembra, desmalezado y control de plagas.' },
+  { title: 'Operario Agrícola', company: 'Producción Agrícola', period: '2014–2015', description: 'Labores generales agrícolas y mantenimiento rural. Apoyo en siembra, desmalezado y control de plagas.' },
 ]
 
 function App() {
