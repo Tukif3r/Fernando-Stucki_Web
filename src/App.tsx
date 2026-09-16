@@ -8,9 +8,9 @@ const sections = ['inicio', 'sobre-mi', 'experiencia', 'habilidades', 'formacion
 const DRIVE_URL = 'https://drive.google.com/drive/folders/1ypJcovJRL5Bnxss0rj47-UDloIv7b3nC?usp=sharing'
 
 const jobs: Job[] = [
-  { title: 'Mantenimiento de Caballerizas', company: 'Sinergy Cloning S.A.', period: '2024', description: 'Cuidado, higiene y alimentación de equinos de polo. Traslado de animales y mantenimiento de instalaciones.' },
-  { title: 'Servicios de Jardinería y Paisajismo', company: 'Independiente', period: '2022–2023', description: 'Diseño, mantenimiento y reparación de áreas verdes y piscinas. Atención a clientes en zona residencial.' },
-  { title: 'Encargado General – Producción Agrícola', company: 'Establecimiento Rural', period: '2016–2021', description: 'Supervisión de 600 hectáreas, coordinación de equipo, gestión administrativa e implementación de ensayos experimentales en soja y sorgo.' },
+  { title: 'Mantenimiento de Caballerizas', company: 'Sinergy Cloning S.A.', period: '2024', description: 'Responsable del cuidado, higiene y alimentación de equinos de polo, además del traslado de animales y mantenimiento preventivo de las instalaciones.' },
+  { title: 'Servicios de Jardinería y Paisajismo', company: 'Independiente', period: '2022–2023', description: 'Diseño, mantenimiento y reparación de áreas verdes y piscinas, con atención directa a clientes en zonas residenciales y ejecución de trabajos de paisajismo.' },
+  { title: 'Encargado General – Producción Agrícola', company: 'Establecimiento Rural', period: '2016–2021', description: 'Supervisión de 600 hectáreas, coordinación de personal, gestión administrativa y ejecución de ensayos experimentales en soja y sorgo, orientados a la mejora productiva.' },
   { title: 'Operario Agrícola', company: 'Producción Agrícola', period: '2014–2015', description: 'Desempeño en tareas agroproductivas y mantenimiento de predios rurales, con participación en siembra, desmalezado, control fitosanitario y cuidado de instalaciones.' },
 ]
 
