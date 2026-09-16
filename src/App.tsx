@@ -90,7 +90,7 @@ function App() {
             <div className="portrait-wrap">
               <div className="portrait-glow" />
               <div className="portrait-card">
-                <img src="/fernando-stucki.jpg" alt="Fernando Stucki" />
+                <img src="/fernando-stucki.png" alt="Fernando Stucki" />
                 <div className="portrait-caption"><strong>Fernando Stucki</strong><span>Agronomía · Precisión · Tecnología</span></div>
               </div>
             </div>
