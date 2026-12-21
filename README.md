@@ -1,32 +1,38 @@
-# Fernando Stucki · Portfolio
+# Contacto STK — Fernando Martín Stucki
 
-Portfolio personal de Fernando Stucki, estudiante de Ingeniería Agronómica en la Universidad San Carlos, con experiencia en producción agrícola e interés en agricultura de precisión, drones multiespectrales, datos y tecnología aplicada al agro.
+Portafolio profesional personal de Fernando Martín Stucki. React, TypeScript y Vite.
 
-## Ejecutar en VS Code
+## Desarrollo local
 
-Requisitos:
-- Node.js 18 o superior recomendado
-- VS Code
+Requiere Node.js compatible con Vite y npm.
 
-Instalación:
-
-```bash
-npm install
+```sh
+npm ci
 npm run dev
 ```
 
-Luego abrí la dirección local que indique Vite.
+## Compilación
 
-Para generar una versión de producción:
-
-```bash
+```sh
 npm run build
+npm run preview
 ```
 
-## Documentación
+El resultado de producción queda en `dist/`.
 
-El botón **CV & Certificaciones** enlaza a la carpeta pública de Google Drive configurada en `src/App.tsx`.
+## Publicación en Netlify
 
-## Foto
+- Para despliegue desde el repositorio: comando de compilación `npm run build`, directorio de publicación `dist`. La configuración se incluye en `netlify.toml`.
+- Para despliegue manual: extraer el ZIP de despliegue y cargar la carpeta que contiene `index.html` y `assets/` en la sección de Deploys del sitio existente. No cargar el ZIP del código fuente como si fuera la versión compilada.
+- No es necesario cambiar el dominio existente.
 
-La foto profesional está en `public/fernando-stucki.jpg`.
+## Contenido y mantenimiento
+
+- `src/App.tsx`: textos, enlaces de contacto, proyectos, publicaciones y navegación.
+- `src/App.css`: estilos y adaptación a pantallas móviles.
+- `public/`: imágenes originales, logo de STK Agro Intelligence e infografías.
+- `index.html`: metadatos de la página.
+
+Los enlaces de WhatsApp abren una conversación con un texto predefinido; no envían mensajes automáticamente. Las publicaciones muestran las infografías originales y enlazan al perfil de LinkedIn; el botón de presentación del piloto apunta al anuncio de STK Agro Intelligence. La aplicación piloto mantiene su acceso por invitación y no se publica su URL privada en este portafolio.
+
+La web es informativa y estática; no almacena registros de prospectos ni integra una API de WhatsApp.
